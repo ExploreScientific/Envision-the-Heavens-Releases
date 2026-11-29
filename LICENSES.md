@@ -134,7 +134,8 @@ Object images shown on the Target page and the Star Seeker chart are sourced fro
     SVBony SV535 lens and a ZWO ASI 585MC Pro: `images/NGC6883-wide.jpg` (Tulip
     to NGC 6883 and WR 134), `images/NGC7822-wide.jpg` (NGC 7822 and Cederblad
     214), `images/NGC7000-wide.jpg` (North America and Pelican) and
-    `images/Sh2-114-wide.jpg` (the Flying Dragon) and `images/Sadr-wide.jpg` (Sadr),
+    `images/Sh2-114-wide.jpg` (the Flying Dragon), `images/Sadr-wide.jpg` (Sadr) and
+    `images/IC443-wide.jpg` (the Jellyfish Nebula with IC 444 and M35, 105mm),
     each scaled to 1400 px on its longer side, except Sadr: his 6° field, scaled from
     5376 × 3024 to 2000 × 1125. Some are lightly edited for presentation, as Sean
     allowed ("rotate and adjust the colors as needed").
@@ -143,16 +144,16 @@ Object images shown on the Target page and the Star Seeker chart are sourced fro
     (0.9° around NGC 7822's bright rim) and `images/Sh2-104.jpg` (0.45°, from the
     Tulip field); each scaled to 500 × 500. (`images/WR134.jpg` was a crop of the
     Tulip field until 2026-11; it is now Jim McKee's own picture of the WR 134 ring.)
-  - **Permission, in his words (2026-10-30, adding Sadr to his 2026-10-26 list):** "I
-    hereby allow Explore Scientific and Wes McDonald the right to use my images
-    (listed specifically below) for the purposes of their programming, advertising,
-    and outreach, with credit to me, Sean M McHenry, the owner of these images. I
-    grant the above permission to use the following images which I have submitted by
-    email: 1. LDN 1251 the Dark Nebula known as the Angler Fish Nebula 2. Tulip
-    Nebula to NGC 6883 and the WR 134 ring (Cygnus) 3. NGC 7822 with Cederblad 214
-    (Cepheus) 4. North America and Pelican Nebulae (Cygnus) 5. The Flying Dragon,
-    Sh2-114, around HIP 105561 (Cygnus) 6. The Sadr Region, 105mm wide dual band
-    image"
+  - **Permission, in his words (2026-11-13, adding the Jellyfish to his 2026-10-30
+    list):** "I hereby allow Explore Scientific and Wes McDonald the right to use my
+    images (listed specifically below) for the purposes of their programming,
+    advertising, and outreach, with credit to me, Sean M McHenry, the owner of these
+    images. I grant the above permission to use the following images which I have
+    submitted by email: 1. LDN 1251 the Dark Nebula known as the Angler Fish Nebula
+    2. Tulip Nebula to NGC 6883 and the WR 134 ring (Cygnus) 3. NGC 7822 with
+    Cederblad 214 (Cepheus) 4. North America and Pelican Nebulae (Cygnus) 5. The
+    Flying Dragon, Sh2-114, around HIP 105561 (Cygnus) 6. The Sadr Region, 105mm wide
+    dual band image 7. The Jellyfish Nebula IC 443 and surrounding area, 105mm image"
 - **Steve Lang** &mdash; the War and Peace Nebula (NGC 6357), taken on an
   Explore Scientific G11, used with permission; the Star Seeker chart's wide
   field (`images/NGC6357-wide.jpg`, scaled to 1400 × 1031). The
@@ -165,6 +166,13 @@ Object images shown on the Target page and the Star Seeker chart are sourced fro
   - **The Carina Nebula** (`images/NGC3372.jpg`, `images/NGC3372-wide.jpg`), used with
     permission: lightly edited for presentation, scaled to 1400 × 1134 for the Star Seeker
     chart and to 500 × 405, letterboxed, for the Target page.
+- **Myron Wasiuta** &mdash; M52 with the Bubble Nebula (NGC 7635) and NGC 7538,
+  taken on a PMC-Eight with a Celestron and HyperStar; the Star Seeker chart's wide
+  field (`images/M52-wide.jpg`, scaled to 1400 × 902). The Target page keeps the
+  existing M52 close-up. Permission, in his words (email to Wes McDonald,
+  2026-11-13): "Wes- you are welcome to use any of the images [...] as far as I'm
+  concerned you guys have as much right to these as I do. This project was
+  successful because of our teamwork."
 - **NASA / JPL** &mdash; specific solar-system and deep-sky imagery
   (e.g., Pluto from New Horizons, PIA19857; Christmas Tree Cluster
   wide-field), public domain. The Sombrero Galaxy (M104) is NASA/ESA and
@@ -316,7 +324,7 @@ practical.
 
 ---
 
-## Comets, meteor showers, and Earth's position
+## Comets, asteroids, meteor showers, and Earth's position
 
 **Comets.** Orbital elements: **IAU Minor Planet Center** (`CometEls.txt`,
 <https://www.minorplanetcenter.net/iau/MPCORB/CometEls.txt>). The app downloads
@@ -324,7 +332,13 @@ the file and refreshes it weekly; nothing from it ships with the app. Comet
 positions and estimated magnitudes are computed on the device from these
 elements.
 
-**Earth's position** for comet positions: the **VSOP87** planetary theory,
+**Asteroids.** Orbital elements and H, G magnitudes: **IAU Minor Planet Center**,
+the yearly list of bright minor planets (`Soft00Bright.txt`,
+<https://www.minorplanetcenter.net/iau/Ephemerides/Bright/2026/Soft00Bright.txt>,
+one per year). The app downloads the year's list; nothing from it ships with the
+app. Positions and magnitudes are computed on the device.
+
+**Earth's position** for comet and asteroid positions: the **VSOP87** planetary theory,
 P. Bretagnon and G. Francou, *Astronomy and Astrophysics* 202, 309 (1988),
 series VSOP87A as published by IMCCE (Paris Observatory), cut to its larger
 terms (`tools/comets/vsop87_earth.py`).
