@@ -296,6 +296,28 @@ Object images shown on the Target page and the Star Seeker chart are sourced fro
   NGC 6210, ESA/Hubble and NASA, <https://commons.wikimedia.org/wiki/File:NGC_6210_HST.tif>;
   Vesta, NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (Dawn),
   <https://commons.wikimedia.org/wiki/File:Dawn_vesta_image_071711.jpg>.
+- **NASA Nancy Grace Roman Space Telescope** &mdash; from Roman's first images (December 2026).
+  NASA science imagery, public domain. NASA's credit: NASA, STScI, Caltech/IPAC; image processing
+  Joseph DePasquale, Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI),
+  Maxime Rizzo (NASA-GSFC).
+  - NGC 3324 and the Gum 31 bubble in the Carina Nebula complex:
+    <https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/>,
+    file STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg (6000 × 3731). Changes: `images/NGC3324-wide.jpg`
+    scaled to 1400 × 871 (the mosaic's black edges kept; the chart blends them away);
+    `images/NGC3324.jpg` cropped to 5110 × 3600 to remove the black edges, scaled to 500 × 352
+    and letterboxed to 500 × 500.
+  - NGC 1316 (Fornax A) with NGC 1317: file STScI-01M90ZZTSTZEH4SZN6SVCJZVN4.jpg (7559 × 4994),
+    from the same first-images release. Changes: `images/NGC1316-wide.jpg` scaled to 1400 × 925
+    (the mosaic's black corners kept; the chart blends them away); `images/NGC1316.jpg` cropped
+    to 3600 × 3100 around the galaxy, scaled to 500 × 431 and letterboxed to 500 × 500.
+  - Abell 3128, a galaxy cluster in Horologium: file STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg
+    (7750 × 5250), from the same release. Changes: `images/Abell3128-wide.jpg` scaled to
+    1400 × 948 (the mosaic's black edges kept); `images/Abell3128.jpg` cropped to 3440 × 3200
+    around the cluster core, scaled to 500 × 465 and letterboxed to 500 × 500.
+  - The galactic centre around Sagittarius A*: file STScI-01M91239P2E7R443PXVB8R7Y3H.jpg
+    (3617 × 4000), from the same release. Changes: `images/SgrA-wide.jpg` scaled to 1266 × 1400
+    (the mosaic's black edges kept); `images/SgrA.jpg` cropped to 3200 × 2600, scaled to
+    500 × 406 and letterboxed to 500 × 500.
 - **ESO and others** &mdash; Centaurus A (NGC 5128), eso0903a: ESO/WFI (optical); MPIfR/ESO/APEX/
   A. Weiss et al. (submillimetre); NASA/CXC/CfA/R. Kraft et al. (X-ray). From Wikimedia Commons:
   <https://commons.wikimedia.org/wiki/File:ESO_Centaurus_A_LABOCA.jpg>. CC BY 4.0.
